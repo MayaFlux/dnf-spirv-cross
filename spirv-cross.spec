@@ -1,5 +1,5 @@
 Name:           spirv-cross
-Version:        1.4.335.0
+Version:        1.4.363.0
 Release:        1%{?dist}
 Summary:        SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high-level languages.
 
@@ -54,7 +54,10 @@ modules needed to develop applications using SPIRV-Cross.
 %{_datadir}/spirv_cross_*/cmake/
 
 %changelog
-* Wed Dec 24 2025 Your Name <your.email@example.com> - 1.4.335.0-1
+* Wed Dec 02 2026 Ranjith Hegde <mayafluxcollective@proton.me> - 1.4.363.0-1
+- Update to Vulkan SDK 1.4.363.0
+
+* Wed Dec 24 2025 Ranjith Hegde <mayafluxcollective@proton.me> - 1.4.335.0-1
 - Static PIC build with separate modular .a libs (core, cpp, etc.) to match common distro packaging
 - Explicit SPIRV_CROSS_STATIC=ON and CLI=ON; FORCE_PIC=ON for Fedora/PIE compatibility
 - RelWithDebInfo for optimized build with symbols; tests off
